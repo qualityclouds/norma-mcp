@@ -8,7 +8,7 @@ Lovable generates React, Vite, TypeScript and Supabase. Norma ships 83 rules for
 
 **Where this sits next to Lovable's own scans.** Lovable's Basic Scan runs on publish and lints your Row Level Security policies, your schema and your dependencies. That is the database side of the failure class behind CVE-2025-48757, and it is the right place to check it. Norma does not look at RLS policies or schema state. It looks at code, which is where the same data leaks with the policies intact: a service-role key in the bundle bypasses every policy you wrote. The two do not overlap, and you want both.
 
-**Free tier is permanent.** Not a trial, no clock. The SOLID architecture ruleset is a Pro feature; everything above is on Free.
+**Free tier is permanent.** Not a trial, no clock. The SOLID design-pattern rules are part of the Teams plan; everything above is on Free.
 
 ## Setup
 
